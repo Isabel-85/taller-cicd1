@@ -1,7 +1,5 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { AppController } from './app.controller';
-import { AppService } from './app.service';
-import { PersonaController } from './persona/persona.controller';
 import { PersonaService } from './persona/persona.service';
 
 describe('AppController', () => {
