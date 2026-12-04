@@ -27,7 +27,7 @@ jobs:
       - name: Analisis estatico con ESLint
         run: npm run lint
       - name: Pruebas unitarias y cobertura de PersonaService
-        run: npm test -- --runInBand --runTestsByPath src/persona/persona.integration.spec.ts
+        run: npm test -- --runInBand --runTestsByPath src/persona/persona.service.spec.ts src/persona/persona.integration.spec.ts
       - name: Compilar backend NestJS
         run: npm run build
       - name: Guardar reporte de cobertura
